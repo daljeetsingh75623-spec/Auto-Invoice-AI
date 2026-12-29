@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Databases & generated artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/generated_invoices/
+data/invoice_packs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
